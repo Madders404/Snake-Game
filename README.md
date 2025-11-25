@@ -32,4 +32,7 @@ Controls
 - P: pause/resume
 - R: restart
 
+(((Made in a uOttawa workshop run by Matt Sehri)))
+
 Enjoy!
+
